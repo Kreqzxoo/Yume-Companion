@@ -247,7 +247,7 @@ rp_card_personas_title: Персоны
 rp_card_personas_desc: Управляйте своими персонами, назначайте им аватары и описания.
 rp_card_prompts_title: Системные промпты
 rp_card_prompts_desc: Настраивайте инструкции и очередь подачи данных о персонаже для ИИ.
-rp_card_discord_bot_title: Discord Gateway
+rp_card_discord_bot_title: "Шлюз Discord"
 rp_card_discord_bot_desc: Подключите своих персонажей к клиенту Discord и общайтесь с ними вне программы.
 rp_card_image_gen_title: Генерация Изображения
 rp_card_image_gen_desc: Настройте работу генерации изображений для ваших персонажей и приключений с ними.
@@ -387,40 +387,40 @@ tools_native_title: Нативные возможности ИИ
 section_tool_calling: РАЗРЕШЕНИЯ ВЫЗОВА ИНСТРУМЕНТОВ
 enable_tool_calling_text: Включить вызов инструментов
 enable_tool_calling_tooltip: Позволяет ИИ нативно выполнять Python-функции во время генерации.
-tool_web_title: WebSearchTool
+tool_web_title: "Поиск в интернете"
 tool_web_desc: Поиск в сети через скрытый API DuckDuckGo для получения актуальных фактов, погоды или новостей в реальном
   времени.
-tool_browse_web_title: BrowserAgentTool [Playwright]
+tool_browse_web_title: "Браузер [Playwright]"
 tool_browse_web_desc: Автономный веб-серфинг через Chromium. Читает чистый текст страниц, нажимает кнопки, заполняет
   формы и скачивает файлы в песочницу.
-tool_gui_action_title: GUIActionTool [Computer Use]
+tool_gui_action_title: "Управление интерфейсом [Computer Use]"
 tool_gui_action_desc: 'Прямое управление интерфейсом ОС: перемещение курсора, клики мыши, ввод текста, скроллинг окон
   и нажатие горячих клавиш (Ctrl+S, Enter и др.).'
-tool_execute_code_title: ExecuteCodeTool [Code Interpreter]
+tool_execute_code_title: "Выполнение кода [Code Interpreter]"
 tool_execute_code_desc: Написание и запуск скриптов на Python и PowerShell в изолированной локальной песочнице для вычислений,
   обработки файлов и парсинга.
-tool_file_organizer_title: FileOrganizerTool [Workspace Manager]
+tool_file_organizer_title: "Управление файлами"
 tool_file_organizer_desc: Просмотр содержимого рабочего стола и папок (ярлыки .lnk, папки, файлы), поиск файлов и автоматическая
   сортировка файлов по категориям.
 tool_planner_title: TaskPlannerTool [Иерархический планировщик]
 tool_planner_desc: Разбивает сложные составные задачи пользователя на упорядоченные цепочки вызовов инструментов и последовательно
   выполняет их.
-tool_app_control_title: AppControlTool
+tool_app_control_title: "Управление приложениями"
 tool_app_control_desc: 'Управление приложениями и ярлыками: запуск программ, открытие системных папок/Корзины, фокус
   окон или завершение процессов.'
-tool_env_snapshot_title: SystemVitalsMonitorTool [Hardware Watchdog]
+tool_env_snapshot_title: "Мониторинг оборудования"
 tool_env_snapshot_desc: Мониторинг железа в реальном времени и фоновый вотчдог, предупреждающий о низком заряде батареи,
   перегреве GPU или завершении загрузок.
-tool_hardware_specs_title: GetHardwareSpecsTool
+tool_hardware_specs_title: "Характеристики оборудования"
 tool_hardware_specs_desc: Получение подробных характеристик ПК (CPU, RAM, GPU, VRAM, накопители) для оценки совместимости
   с играми и локальными нейросетями.
-tool_read_clipboard_title: ClipboardReaderTool
+tool_read_clipboard_title: "Чтение буфера обмена"
 tool_read_clipboard_desc: Чтение текущего текстового содержимого системного буфера обмена для анализа и ответов на вопросы.
-tool_url_title: OpenURLTool
+tool_url_title: "Открытие URL"
 tool_url_desc: Открытие ссылок и веб-сайтов (например, YouTube или GitHub) в браузере по умолчанию по вашей просьбе.
-tool_sysinfo_title: GetSystemInfoTool
+tool_sysinfo_title: "Информация о системе"
 tool_sysinfo_desc: Получение точного системного времени, даты и дня недели для ориентации спутника в текущем расписании.
-tool_media_title: MediaControlTool
+tool_media_title: "Управление мультимедиа"
 tool_media_desc: Управление системным воспроизведением медиа на ПК (пауза, плей, переключение треков в Spotify, YouTube
   или плеере).
 tool_vision_title: TakeScreenshotTool [Зрение]
@@ -969,18 +969,18 @@ image_gen_warning: '⚠ Внимание: Одновременная работ�
 image_gen_save: Сохранить && Закрыть
 image_gen_subtitle: ЛОКАЛЬНАЯ И ОБЛАЧНАЯ ДИФФУЗИЯ
 image_gen_api_key_placeholder: Введите API-ключ здесь...
-discord_gateway_title: Discord Gateway
+discord_gateway_title: "Шлюз Discord"
 discord_info: Введите токен вашего Discord-бота, чтобы подключить текущего активного персонажа к Discord. Бот будет отвечать
   на сообщения на серверах, к которым у него есть доступ.
 discord_status_stopped: ОСТАНОВЛЕН
 discord_status_running: ЗАПУЩЕН
 discord_start_btn: Запустить бота
 discord_stop_btn: Остановить бота
-discord_gateway_header: DISCORD GATEWAY
+discord_gateway_header: "ШЛЮЗ DISCORD"
 discord_gateway_subtitle: ИНТЕГРАЦИЯ БОТА
 discord_token_label: ТОКЕН БОТА
 discord_gateway_status: 'Текущий статус:'
-soul_memory_title: Yume Memory Archive
+soul_memory_title: "Архив памяти Yume"
 soul_memory_subtitle: Агент Yume Memory анализирует диалоги и обновляет базу данных в фоне. Вы можете редактировать факты
   вручную.
 soul_memory_placeholder: Содержимое файла памяти появится здесь...
@@ -1156,7 +1156,7 @@ hint_npc_readonly: NPC, созданные движком (только чтен
 no_active_npcs: В этой сцене нет активных NPC
 btn_apply_changes: Применить
 unknown: Неизвестно
-tooltip_soul_memory: Yume Memory
+tooltip_soul_memory: "Память Yume"
 tooltip_world_state: Состояние мира
 tooltip_continue_plot: Продолжить сюжет
 tooltip_intervene: Вмешаться (остановить ход ИИ)
@@ -2319,3 +2319,240 @@ llm_plain_text_hint: "ИИ отвечает только тем, что гово
 stt_language_label: "Язык распознавания речи"
 stt_language_tooltip: "Фиксированный язык надёжнее, чем «Автоматически», особенно для коротких фраз."
 stt_language_auto: "Определять автоматически"
+
+# Additional Russian translations
+settings_vision: "Распознавание изображений"
+ai_vision_device: "Устройство распознавания изображений"
+ai_vision_gpu: "Видеокарта для распознавания изображений"
+vision_title: "Распознавание изображений"
+vision_intro: "Небольшая отдельная модель описывает изображения (вложения чата и изображения Discord), чтобы с ними могла работать любая модель чата, в том числе текстовая или локальная. Модель запускается в отдельном процессе на видеокарте, выбранной в разделе «Сервисы ИИ», и автоматически останавливается при простое."
+vision_enable: "Включить распознавание изображений"
+vision_mode_fallback: "Только если модель чата не поддерживает изображения (по умолчанию)"
+vision_mode_always: "Всегда (описывать каждое изображение текстом)"
+vision_mode_label: "Когда использовать"
+vision_idle_label: "Остановка при простое"
+vision_idle_tip: "Останавливать модель после указанного числа минут простоя, чтобы освободить видеопамять. 0 = не останавливать."
+vision_px_label: "Размер изображения для модели"
+vision_px_tip: "Длина наибольшей стороны изображения. Меньше — быстрее и требует меньше памяти."
+vision_model_title: "Модель распознавания изображений"
+vision_model_none: "— модель не выбрана —"
+vision_model_custom: "Своя модель (выбрать файлы)..."
+vision_download: "Скачать && установить"
+vision_installed: "Установлено"
+vision_delete: "Удалить файлы"
+vision_cancel: "Отменить загрузку"
+vision_pick: "Выбрать..."
+vision_custom_model: "Модель (.gguf)"
+vision_custom_mmproj: "Проектор (mmproj .gguf)"
+vision_custom_note: "Выберите модель Vision GGUF и соответствующий ей файл mmproj."
+vision_hw_title: "Оборудование, инструкция и проверка"
+vision_open_ai_services: "Выбрать устройство / видеокарту (Сервисы ИИ)"
+vision_hw_cpu: "Работает на процессоре (медленнее)."
+vision_hw_gpu: "Работает на: {name}"
+vision_prompt_label: "Инструкция для модели распознавания"
+vision_prompt_reset: "Восстановить исходную инструкцию"
+vision_test: "Проверить на изображении..."
+vision_test_running: "Загрузка модели и описание изображения..."
+vision_test_failed: "Ошибка: {error}"
+vision_result_hint: "Здесь появится описание тестового изображения."
+vision_server_start: "Загрузить модель сейчас"
+vision_server_stop: "Остановить модель"
+vision_loading: "Загрузка модели распознавания..."
+vision_loaded: "Модель загружена."
+vision_state_off: "Распознавание изображений выключено."
+vision_state_ready: "Готово. Модель загрузится при первом использовании."
+vision_state_nomodel: "Включено, но установленная модель не выбрана."
+vision_download_done: "Установлено. Распознавание изображений готово."
+vision_download_failed: "Ошибка загрузки: {error}"
+vision_download_cancelled: "Загрузка отменена."
+vision_delete_confirm: "Удалить скачанные файлы этой модели?"
+vision_err_dns: "Не удалось подключиться к {host}: не удалось разрешить имя узла. Возможно, DNS-фильтр, брандмауэр или VPN блокирует серверы загрузки Hugging Face (*.hf.co). Разрешите доступ или скачайте файлы вручную (ссылки выше)."
+vision_err_network: "Ошибка сети при загрузке. Проверьте подключение и повторите попытку."
+vision_manual: "Ручная загрузка (поместите оба файла в папку assets/vision_models/"
+vision_min_vram: "рекомендуется от"
+vision_language_label: "Язык описания"
+vision_language_auto: "Как в приложении (по умолчанию)"
+settings_dashboard: "Мониторинг"
+dashboard_title: "Мониторинг производительности"
+dashboard_intro: "Отдельная веб-страница (с собственным портом и токеном доступа) показывает загрузку ЦП, ОЗУ, видеокарты, процессы, активные сервисы и последние строки журнала Yume Companion. Она доступна только для чтения и не показывает чаты или ключи API."
+dashboard_autostart: "Запускать мониторинг вместе с программой"
+dashboard_lan: "Доступ с других устройств домашней сети (LAN)"
+dashboard_port_label: "Порт"
+dashboard_link_label: "Ссылка"
+dashboard_start: "Запустить мониторинг"
+dashboard_stop: "Остановить мониторинг"
+dashboard_open: "Открыть в браузере"
+dashboard_copy: "Копировать ссылку"
+dashboard_new_token: "Новый токен доступа"
+dashboard_status_stopped: "Состояние: остановлено"
+dashboard_status_running: "Состояние: запущено на порту {port}"
+dashboard_status_error: "Ошибка мониторинга: {err}"
+dashboard_port_conflict: "Этот порт используется веб-сервером Android. Выберите другой."
+dashboard_port_busy: "Порт {port} уже используется."
+dashboard_restart_hint: "Перезапустите мониторинг, чтобы применить изменения."
+dashboard_link_copied: "Ссылка скопирована."
+dashboard_note: "По умолчанию мониторинг доступен только на этом ПК. Включайте доступ по LAN только в доверенных сетях. Ссылка содержит токен доступа — не передавайте её другим."
+tool_hub_toggle_tooltip: "Инструмент активен"
+tool_action_confirm_title: "Подтверждение действия"
+tool_action_confirm_body: "ИИ хочет выполнить действие. Подтверждайте только то, о чём попросили.\n\nИнструмент: {tool}\n{summary}"
+agent_models_title: "Рекомендуемые модели для инструментов"
+agent_models_intro: "Инструменты (браузер, файлы, код и т. п.) управляются вашей языковой моделью — она должна поддерживать вызов инструментов. Модели ниже их поддерживают: скачайте модель и затем выберите её в разделе «Языковая модель и API». Видеокарты назначаются в разделе «Сервисы ИИ»."
+agent_models_vision: "Управление интерфейсом и анализ экрана: используйте модель распознавания изображений (рекомендуются Qwen2.5-VL 3B или 7B, хорошо понимающие содержимое экрана)."
+agent_models_open_vision: "Открыть настройки распознавания изображений"
+agent_models_download: "Скачать"
+agent_models_cancel: "Отмена"
+agent_models_delete: "Удалить"
+agent_models_installed: "Установлено: {p}"
+agent_models_ready: "Готово: выберите модель в разделе Local LLM. Файл: {p}"
+agent_models_cancelled: "Отменено."
+backup_grp_characters: "Персонажи и чаты"
+backup_grp_user_data: "Настройки, персоны, шаблоны и лорбуки"
+backup_grp_api_keys: "Ключи API"
+backup_grp_soul_memory: "Память Yume"
+backup_grp_soul_stage: "Сцены Yume Stage и память NPC"
+backup_grp_avatars: "Аватары и кэш изображений"
+backup_grp_media: "Фоны и окружающие звуки"
+backup_grp_live2d: "Ресурсы Live2D / VRM"
+backup_grp_voices: "Голоса TTS"
+backup_grp_rvc: "Модели RVC"
+backup_grp_models: "Локальные модели LLM"
+home_greet_morning: "Доброе утро"
+home_greet_day: "Здравствуйте"
+home_greet_evening: "Добрый вечер"
+home_greet_night: "Доброй ночи"
+home_welcome_title: "Добро пожаловать в {name}"
+home_welcome_sub: "Три простых шага — и ваш помощник готов."
+home_step1_title: "Выберите модель"
+home_step1_text: "Выберите локальную модель или подключите онлайн-сервис."
+home_step1_btn: "Открыть настройки"
+home_step2_title: "Создайте персонажа"
+home_step2_text: "Опишите характер и внешность — или доверьте это помощнику ИИ."
+home_step2_btn: "Создать персонажа"
+home_step3_title: "Или выберите готового"
+home_step3_text: "Импортируйте карточки или найдите готовых персонажей в галерее."
+home_step3_btn: "Открыть галерею"
+home_tip: "Совет: мониторинг в настройках показывает скорость и расход ресурсов во время общения."
+alerts_title: "Оповещения"
+alerts_intro: "Предупреждает о высокой загрузке видеопамяти, ОЗУ, ЦП, контекста, температуре или замедлении ИИ и озвучки. Оповещения появляются в мониторинге и в виде небольшого сообщения в приложении."
+alerts_enable: "Включить оповещения"
+alerts_toast: "Показывать оповещения в приложении"
+alerts_vram: "Видеопамять от"
+alerts_ram: "ОЗУ от"
+alerts_context: "Контекст от"
+alerts_temp: "Температура видеокарты от"
+toollog_title: "Журнал инструментов"
+toollog_intro: "Показывает, что ИИ выполнил с помощью инструментов, было ли ваше подтверждение и каков результат. Секретные данные скрываются, длинные тексты сокращаются. Файл: logs/tool_log.jsonl."
+toollog_enable: "Вести журнал инструментов"
+presets_title: "Быстрые шаблоны"
+presets_detected: "Обнаружено: {gpu} · {vram:.0f} ГБ видеопамяти"
+presets_no_gpu: "Видеокарта NVIDIA не обнаружена — шаблоны используют умеренные настройки."
+presets_intro: "Одним нажатием можно задать размер контекста, длину ответа, глубину рассуждения, размер фрагментов речи и изображения. Всё можно настроить вручную позже."
+presets_recommended: "рекомендуется"
+presets_facts: "Контекст {ctx} · ответ до {mt} токенов"
+presets_apply: "Применить"
+netllm_scan_toast_title: "Поиск в сети"
+netllm_scan_toast: "Поиск llama.cpp / Ollama в вашей сети... (около 10 секунд)"
+netllm_remote_on_title: "Активен удалённый ПК"
+netllm_remote_on_toast: "Все персонажи с локальной LLM ({n}) автоматически переведены на удалённый ПК. Место запуска заблокировано."
+netllm_remote_off_title: "Активен этот ПК"
+netllm_remote_off_toast: "Персонажи снова используют локальный llama.cpp на этом ПК."
+netllm_locked_hint: "Активен удалённый ПК: место запуска заблокировано. Все персонажи с локальной LLM ({n}) автоматически используют LLM на удалённом ПК. Чтобы изменить это, выберите «Этот ПК» в разделе сети."
+provider_simple_hint: "Облачные API: выберите сервис и введите ключ доступа. «Local LLM» означает, что ИИ работает на этом или другом ПК (см. блок ниже)."
+character_language_label: "Язык ответов персонажа"
+character_language_auto: "Автоматически (язык приложения)"
+remote_model_ready: "УДАЛЁННАЯ МОДЕЛЬ ГОТОВА"
+remote_model_loading: "ЗАГРУЗКА УДАЛЁННОЙ МОДЕЛИ..."
+remote_model_offline: "УДАЛЁННАЯ МОДЕЛЬ НЕДОСТУПНА"
+agent_models_open_services: "Открыть назначение видеокарт (Сервисы ИИ)"
+ai_tool_models_gpu_title: "Модели инструментов (вызов инструментов и MCP): назначение видеокарт. Если ничего не отмечено, используется видеокарта языковой модели."
+settings_visualization: "Визуализация"
+vrm_card_title: "Естественные движения (VRM-аватар)"
+vrm_natural_label: "Включить естественные движения"
+vrm_eye_contact_label: "Зрительный контакт (аватар смотрит на камеру)"
+vrm_animations_label: "Воспроизводить движения всего тела при эмоциях"
+vrm_intensity_label: "Интенсивность эмоций"
+vrm_idle_label: "Дыхание / движения головы"
+vrm_blink_label: "Частота моргания"
+vrm_hold_label: "Задержка эмоции перед расслаблением"
+vrm_card_hint: "Аватар дышит, моргает через разные интервалы, слегка двигает головой и плавно меняет эмоции. Эмоции определяются по тексту ИИ (в том числе *действиям*). Для каждого персонажа можно настроить в разделе «Настройки персонажа > Визуализация»."
+btn_check_visualization: "Визуализация"
+char_viz_engine_label: "Визуализация этого персонажа"
+char_viz_open_button: "Настроить модель, папку и выражения..."
+char_viz_natural_label: "Естественные движения (VRM) для этого персонажа"
+visuals_disabled_hint: "Включите систему Yume Companion выше, чтобы здесь появились режим отрисовки, FPS и фон."
+ctx_status_optimal: "Оптимально"
+ctx_status_moderate: "Умеренно"
+ctx_status_critical: "Критично"
+ctx_unlimited: "Без ограничения"
+ctx_tip_limit: "⚠️ Контекст близок к пределу — выполните суммирование или сократите историю."
+ctx_tip_large: "💡 История чата большая — рекомендуется скоро выполнить суммирование."
+ctx_tip_ok: "✨ Нагрузка на память сбалансирована."
+ctx_title: "АНАЛИЗ КОНТЕКСТА"
+ctx_system: "Системная инструкция и карточка"
+ctx_memory: "Память Yume"
+ctx_lore: "Активные лорбуки"
+ctx_history: "История чата"
+ctx_budget: "Доступный контекст"
+settings_image_gen: "Генерация изображений"
+img_enable: "Включить генерацию изображений"
+img_provider: "Сервис"
+img_style_title: "Модель, стиль и размер"
+img_test_title: "Тестовое изображение"
+img_test_btn: "Создать тестовое изображение"
+img_cancel_btn: "Отмена"
+img_prefix: "Префикс стиля (добавляется в начало каждого запроса)"
+img_negative: "Негативный промпт"
+img_width: "Ширина"
+img_height: "Высота"
+img_steps: "Шаги"
+img_card_title: "Сервис (локальный или облачный API)"
+img_model: "Модель на сервере"
+img_where_title: "Где работает ИИ для изображений?"
+img_provider_hint: "Облачные сервисы (DALL-E, NovelAI, FLUX): выберите сервис и введите ключ доступа. A1111 / Forge / ComfyUI: локально или на другом ПК — см. блок ниже."
+img_tip: "Совет: запустите сервер изображений на другом ПК с включёнными API и сетевым доступом (A1111 / Forge: --api --listen, ComfyUI: --listen) и разрешите порт в брандмауэре."
+srv_installer_hint: "Запустить ИИ на другом ПК? «Yume LLM Server» настроит там движок, рекомендуемые для оборудования модели и кнопку запуска — с установщиком, ярлыком и средством удаления."
+srv_installer_button: "Сохранить установщик сервера..."
+srv_installer_missing: "Установщик сервера не найден в папке программы (tools\\server\\Yume-LLM-Server-Setup.exe)."
+srv_installer_dialog: "Сохранить установщик сервера (например, на USB-накопитель или в сетевую папку)"
+srv_installer_saved: "Установщик сохранён: {p}\nЗапустите его на другом ПК, нажмите там «Start server» и введите показанный адрес здесь."
+vis_where_title: "Где работает модель распознавания изображений?"
+vis_this_pc: "💻  На этом ПК\nYume самостоятельно запускает модель распознавания."
+vis_other_pc: "🌐  На другом ПК в моей сети\nНа нём работает Yume LLM Server."
+vis_address_ph: "IP-адрес другого ПК, например 192.168.1.50"
+vis_tip: "Совет: выберите модель распознавания изображений в Yume LLM Server на другом ПК — она работает на порту 8081."
+vis_live_loading: "● Подключение к серверу распознавания..."
+vis_live_online: "● Сервер распознавания доступен{m}"
+vis_fail_conn: "Нет ответа. Запущен ли Yume LLM Server с моделью распознавания и настроено ли правило брандмауэра?"
+srv_installer_hint_image: "ИИ для изображений на другом ПК? «Yume LLM Server» установит там движок и рекомендуемые аниме-модели. Затем выберите «Automatic1111» и введите указанный адрес (порт 8082)."
+pair_mode_install: "Приложение ещё не установлено"
+pair_mode_connect: "Приложение установлено"
+pair_hint_install: "Отсканируйте этот код камерой телефона: он откроет загрузку последней версии приложения Android (APK). Откройте файл и разрешите установку. После установки нажмите выше «Приложение установлено»."
+pair_check_apk: "Повторить поиск адреса загрузки"
+pair_copy_apk: "Копировать ссылку загрузки (вместо QR-кода)"
+pair_apk_searching: "Поиск последней версии приложения..."
+pair_apk_ready: "Последняя версия приложения: {u}"
+pair_apk_page: "Файл приложения пока не найден или GitHub недоступен — код откроет страницу релиза: {u}"
+settings_spotify: "Spotify"
+updates_install_button: "Скачать и установить"
+updates_install_tooltip: "Скачивает установщик новой версии, проверяет контрольную сумму SHA-256 и запускает его. Для этого Yume Companion закрывается."
+updates_install_ready: "Установщик ({size}) можно скачать и проверить автоматически: нажмите «Скачать и установить»."
+updates_install_unavailable: "В этом релизе нет установщика с контрольной суммой для автоматической установки — используйте страницу релиза."
+updates_confirm_title: "Установить обновление"
+updates_confirm_body: "Будет скачана версия {remote} ({size}) и проверена её контрольная сумма SHA-256. Затем Yume Companion закроется и запустится установщик.\n\nВаши персонажи, чаты и настройки сохранятся. При желании сначала создайте резервную копию («Резервное копирование и восстановление»).\n\nПродолжить?"
+updates_downloading: "Загрузка обновления..."
+updates_downloading_mb: "Загрузка обновления... {done} из {total} МБ"
+updates_cancel: "Отмена"
+updates_cancelled: "Загрузка отменена."
+updates_started: "Контрольная сумма совпала. Установщик запускается, Yume Companion закрывается."
+updates_err_no_setup: "В этом релизе нет файла установщика."
+updates_err_no_checksum: "В релизе нет контрольной суммы, поэтому файл невозможно проверить. Ничего не установлено."
+updates_err_bad_url: "Адрес загрузки не принадлежит репозиторию проекта. Ничего не установлено."
+updates_err_disk_space: "Недостаточно свободного места на диске для загрузки."
+updates_err_network: "Не удалось скачать файл (возможно, проблема подключения). Повторите попытку."
+updates_err_size: "Размер скачанного файла неверен. Файл удалён, ничего не установлено."
+updates_err_hash: "Контрольная сумма SHA-256 скачанного файла не совпадает. Файл удалён, ничего не установлено."
+updates_err_hash_conflict: "Опубликованные контрольные суммы этого релиза противоречат друг другу. Ничего не установлено."
+updates_err_not_exe: "Скачанный файл не является программой Windows. Файл удалён, ничего не установлено."
+updates_err_launch: "Не удалось запустить установщик."
+update_available_install: "Скачать и установить"
+update_available_open: "Открыть страницу релиза"
